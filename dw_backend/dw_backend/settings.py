@@ -17,7 +17,7 @@ SECRET_KEY = '***REMOVED***'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ["backend"]
+ALLOWED_HOSTS = ["https://drainwalk.tech/"]
 
 
 # Application definition
