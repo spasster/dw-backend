@@ -16,9 +16,14 @@ SECRET_KEY = '***REMOVED***'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
-
 ALLOWED_HOSTS = ['backend', 'localhost', '127.0.0.1', 'drainwalk.tech', 'frontend']
 
+CSRF_COOKIE_SECURE = True
+CSRF_TRUSTED_ORIGINS = [
+    'https://drainwalk.tech/',
+    'http://localhost/',
+    'http://127.0.0.1/',
+]
 # Application definition
 
 INSTALLED_APPS = [
