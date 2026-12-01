@@ -30,7 +30,7 @@ Python 3.12, Django 5.1, Django REST Framework, SimpleJWT, django-cors-headers, 
 
 ## Getting started
 
-Needs MySQL with a database named `drainwalk` (user `root`, port 3306, see `dw_backend/settings.py`). The password and host come from the environment variables `DJANGO_DB_PASSWORD` and `DJANGO_DB_HOST`.
+Needs MySQL with a database named `drainwalk` (user `root`, port 3306, see `dw_backend/settings.py`). The password and host come from the environment variables `DJANGO_DB_PASSWORD` and `DJANGO_DB_HOST`. Also set `DJANGO_SECRET_KEY` (used for Django and for signing JWTs) and `CLOUDFLARE_TURNSTILE_SECRET_KEY`.
 
 ```bash
 pip install -r requirements.txt
